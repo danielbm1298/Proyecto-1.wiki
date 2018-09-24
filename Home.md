@@ -7,7 +7,11 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 * Plan de iteraciones:
 * Descomposición de cada user story en tareas:
 * Asignación de tareas a cada miembro del equipo:
+
 **Diagrama de clases**
+
 **Descripción de las estructuras de datos desarrolladas**
+
 **Descripción detallada de los algoritmos desarrollados**
+
 **Problemas encontrados**
