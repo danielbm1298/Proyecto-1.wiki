@@ -1,5 +1,6 @@
 **Breve descripción del problema**
 El proyecto consiste en crear el juego Dots implementado en java, utilizando el paradigma orientado a objetos. El juego consiste en unir puntos para crear figuras, dependiendo de la cantidad de figuras y su longitud, se le dan puntos a uno de los dos jugadores.
+
 **Planificación y administración del proyecto**
 * Lista de features:
 * Historias de usuario:
