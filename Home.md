@@ -17,19 +17,17 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 
       6. Que pueda jugar más de una persona.
 
-      7. Ejecutar el juego en varias computadoras.
+      7. Crear un Stand by en la pantalla.
 
-      8. Crear un Stand by en la pantalla.
+      8. Mostrar en pantalla el tablero.
 
-      9. Mostrar en pantalla el tablero.
+      9. Dibujar en pantalla.
 
-      10. Dibujar en pantalla.
+      10. Enviar estado de la malla.
 
-      11. Enviar estado de la malla.
+      11. Crear una pantalla de game over.
 
-      12. Crear una pantalla de game over.
-
-      13. Crear new game a los jugadores en cola.
+      12. Crear new game a los jugadores en cola.
 
 * Historias de usuario:
 
@@ -46,8 +44,6 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
       * Se bloquee el área de la figura encerrada.
 
       * Pueda jugar mas de una persona.
-
-      * Se pueda ejecutar el juego en varias computadoras.
 
       * Tenga una pantalla Stand by.
 
