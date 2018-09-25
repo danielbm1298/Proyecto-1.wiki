@@ -4,6 +4,8 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 
 **Planificación y administración del proyecto**
 * Lista de features:
+1. Unir puntos mediante lineas.
+2. Formar figuras geométricas
 * Historias de usuario:
 * Distribución de historias de usuario por criticalidad:
 * Plan de iteraciones:
@@ -15,5 +17,3 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 **Descripción de las estructuras de datos desarrolladas**
 
 **Descripción detallada de los algoritmos desarrollados**
-
-**Problemas encontrados**
