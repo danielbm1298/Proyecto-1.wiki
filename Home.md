@@ -58,10 +58,23 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
       * Inicie juego cuando termine otro.
 
 * Distribución de historias de usuario por criticalidad:
+
+
+
 * Plan de iteraciones:
+
+
+
 * Descomposición de cada user story en tareas:
+
+
+
 * Asignación de tareas a cada miembro del equipo:
 
+      * Daniel Brenes Martínez:
+      * Yenson:
+      * Aaron Retana Salazar:
+      * Gerom Watson Araya:
 **Diagrama de clases**
 
 **Descripción de las estructuras de datos desarrolladas**
