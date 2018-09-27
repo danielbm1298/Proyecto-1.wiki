@@ -111,7 +111,8 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
       * Gerom Watson Araya: Crear estructuras de datos del servidor y control de server.
 
 **Diagrama de clases**
-![](https://www.dropbox.com/s/ty33fdeu6ce3ghl/diagrama%20de%20clases.png?dl=0)
+
+![](https://www.lucidchart.com/invitations/accept/49f9acc5-18d0-49e0-94a3-c1fcb0462f5e)
 
 **Descripción de las estructuras de datos desarrolladas**
 
