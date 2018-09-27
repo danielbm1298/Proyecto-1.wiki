@@ -62,53 +62,65 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 * Plan de iteraciones:
 
       1. Primer Span: 
-            * 
-            * 
-            * 
+            * Mostrar el tablero.
+            * Dibujar en pantalla.
+            * Enviar estado de malla.
+            * Que pueda jugar mas de una persona.
       2. Segundo Span:
-            * 
-            * 
-            * 
+            * Pantalla Game Over.
+            * Unir puntos.
+            * Formar figuras geométricas.
+            * Crear new game a jugadores en cola.
       3.Tercer Span: 
-            * 
-            * 
-            *  
+            * Área cambia de color al cerrar una figura.
+            * Obtener puntos por figuras.
+            *  Bloquear área de figura encerrada.
+            * Crear Stand By en pantalla.
 
 * Descomposición de cada user story en tareas:
 
-      * Unir puntos entre lineas en el tablero:
+      * Unir puntos entre lineas en el tablero: Crear una interfaz donde se puedan unir dos puntos del tablero.
 
-      * Formar figuras geométricas en el tablero:
+      * Formar figuras geométricas en el tablero: Crear una interfaz donde se formen figuras con las lineas.
 
-      * Obtener puntos por figuras dibujadas en el tablero:
+      * Obtener puntos por figuras dibujadas en el tablero: Crear un contador de figuras en el juego.
 
-      * La figura cambie de color cuando se encierre:
+      * La figura cambie de color cuando se encierre: En la interfaz cambia de color las figuras encerradas.
 
-      * Se bloquee el área de la figura encerrada:
+      * Se bloquee el área de la figura encerrada: En el grid del juego se bloquean las figuras encerradas.
 
-      * Pueda jugar mas de una persona:
+      * Pueda jugar mas de una persona: Se debe crear un servidor para que juegue mas de una persona.
 
-      * Tenga una pantalla Stand by:
+      * Tenga una pantalla Stand by: Crear una interfaz donde este el stand by mientras el segundo jugador entra.
 
-      * Muestre el tablero en la pantalla:
+      * Muestre el tablero en la pantalla: Crear interfaz que muestre en pantalla el tablero del juego.
 
-      * Se pueda dibujar en pantalla:
+      * Se pueda dibujar en pantalla: Que se pueda dibujar lineas entre dos puntos del tablero.
 
-      * Se actualice la pantalla:
+      * Se actualice la pantalla: Que el servidor mande información para actualizar la pantalla.
 
-      * Tenga una pantalla de game over:
+      * Tenga una pantalla de game over: Crear interfaz para cuando termine el juego.
 
-      * Inicie juego cuando termine otro:      
+      * Inicie juego cuando termine otro: Cuando termine el juego crear un juego nuevo para los jugadores en cola.      
 
 * Asignación de tareas a cada miembro del equipo.
 
-      * Daniel Brenes Martínez: 
-      * Aaron Retana Salazar:
-      * Yenson Umaña Solano:
-      * Gerom Watson Araya:
+      * Daniel Brenes Martínez: Crear las estructuras de datos del juego. 
+      * Aaron Retana Salazar: Control de server y sockets.
+      * Yenson Umaña Solano: Crear la interfaz del juego.
+      * Gerom Watson Araya: Crear estructuras de datos del servidor y control de server.
 
 **Diagrama de clases**
 
 **Descripción de las estructuras de datos desarrolladas**
 
+En el juego se hace uso de una lista principal con listas adentro, de esta manera se hace una matriz en donde se trabajará la lógica del juego, a su vez esta matriz tiene dentro de ella las coordenadas con orden de números y letras, estas coordenadas son objetos tipo lista doblemente enlazada circular, esto con el fin de recorrerla mas fácilmente.
+En las coordenadas se tienen listas con ocho nodos, todos llenos de ceros, estos representan puntos cardinales que funcionan para manejar con que otro punto conectan, al conectarse con otro punto se cambia el dato por un uno.
+Se hace uso de colas para manejar la llegada de clientes al servidor por sockets. Se hace uso de pilas para comparar las listas y revisar cuando una figura se cierra.
+
 **Descripción detallada de los algoritmos desarrollados**
+
+Buscar figura:
+Camino corto:
+Bloquear figura:
+Suma de cuatro:
