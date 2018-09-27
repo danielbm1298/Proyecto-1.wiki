@@ -121,6 +121,9 @@ Se hace uso de colas para manejar la llegada de clientes al servidor por sockets
 **Descripción detallada de los algoritmos desarrollados**
 
 Buscar figura:
+
 Camino corto:
+
 Bloquear figura:
+
 Suma de cuatro:
