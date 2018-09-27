@@ -120,10 +120,14 @@ Se hace uso de colas para manejar la llegada de clientes al servidor por sockets
 
 **Descripción detallada de los algoritmos desarrollados**
 
-Buscar figura:
+Buscar figura: Este algoritmo añade el primer punto de la ultima conexión realizada a una pila y el otro elemento es igual a una variable llegada.Empieza analizando el ultimo elemento de la pila donde se añadió con los elementos de una lista de todas las conexiones, cuando encuentra un elemento lo añade a la pila y elimina la conexión encontrada de la lista.Luego sigue analizando la lista de conexiones hasta que encuentre un elemento igual a llegada o que la lista de conexiones se acabe 
 
-Camino corto:
 
-Bloquear figura:
+Bloquear figura:Analiza una lista de una figura cerrada y dentro de la lista de direcciones de los puntos verifica que después de una conexión bloquee todas las siguientes direcciones hasta encontrar la dirección donde estaba la figura
 
-Suma de cuatro:
+
+Suma de cuatro:Este algoritmo recibe una lista donde esta marcada la dirección donde el punto recibe una linea y al otro punto de la figura le suma cuatro al indice del punto anterior para tener las dos listas con dirección
+
+
+Bloquear conexiones:Este algoritmo detecta cuales son las conexiones en las figuras cerradas que ya no pueden ser utilizadas para formar otras figuras en el tablero 
+
