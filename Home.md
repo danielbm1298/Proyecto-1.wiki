@@ -67,11 +67,33 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 
 * Descomposición de cada user story en tareas:
 
+      * Unir puntos entre lineas en el tablero:
 
+      * Formar figuras geométricas en el tablero:
 
-* Asignación de tareas a cada miembro del equipo:
+      * Obtener puntos por figuras dibujadas en el tablero:
 
-      * Daniel Brenes Martínez:
+      * La figura cambie de color cuando se encierre:
+
+      * Se bloquee el área de la figura encerrada:
+
+      * Pueda jugar mas de una persona:
+
+      * Tenga una pantalla Stand by:
+
+      * Muestre el tablero en la pantalla:
+
+      * Se pueda dibujar en pantalla:
+
+      * Se actualice la pantalla:
+
+      * Tenga una pantalla de game over:
+
+      * Inicie juego cuando termine otro:      
+
+* Asignación de tareas a cada miembro del equipo.
+
+      * Daniel Brenes Martínez: 
       * Aaron Retana Salazar:
       * Yenson Umaña Solano:
       * Gerom Watson Araya:
