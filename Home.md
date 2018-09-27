@@ -72,9 +72,10 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 * Asignación de tareas a cada miembro del equipo:
 
       * Daniel Brenes Martínez:
-      * Yenson:
       * Aaron Retana Salazar:
+      * Yenson Umaña Solano:
       * Gerom Watson Araya:
+
 **Diagrama de clases**
 
 **Descripción de las estructuras de datos desarrolladas**
