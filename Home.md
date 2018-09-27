@@ -61,7 +61,18 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 ![](https://www.lucidchart.com/publicSegments/view/158d1566-1922-4572-9ff6-a8e5c2150635/image.png)
 * Plan de iteraciones:
 
-
+      1. Primer Span: 
+            * 
+            * 
+            * 
+      2. Segundo Span:
+            * 
+            * 
+            * 
+      3.Tercer Span: 
+            * 
+            * 
+            *  
 
 * Descomposición de cada user story en tareas:
 
