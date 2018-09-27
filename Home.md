@@ -112,6 +112,8 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 
 **Diagrama de clases**
 
+![](https://www.dropbox.com/s/ty33fdeu6ce3ghl/diagrama%20de%20clases.png?dl=0)
+
 **Descripción de las estructuras de datos desarrolladas**
 
 En el juego se hace uso de una lista principal con listas adentro, de esta manera se hace una matriz en donde se trabajará la lógica del juego, a su vez esta matriz tiene dentro de ella las coordenadas con orden de números y letras, estas coordenadas son objetos tipo lista doblemente enlazada circular, esto con el fin de recorrerla mas fácilmente.
