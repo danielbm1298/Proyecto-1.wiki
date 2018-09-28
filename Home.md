@@ -59,7 +59,7 @@ El proyecto consiste en crear el juego Dots implementado en java, utilizando el 
 
 * Distribución de historias de usuario por criticalidad:
 
-![](https://www.lucidchart.com/invitations/accept/9c561668-3352-4db9-a14c-27518d8efd45)
+[El diagrama de distribucion de historias se encuentra en este vinculo](https://www.lucidchart.com/invitations/accept/9c561668-3352-4db9-a14c-27518d8efd45)
 
 * Plan de iteraciones:
 
